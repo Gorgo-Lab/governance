@@ -57,7 +57,7 @@ Collaborare è una scelta libera, e per questo richiede chiarezza. Chi apre la p
 
 Un impegno preso liberamente resta un impegno, per chi guida come per chi si unisce. Gli altri ci fanno affidamento e ci costruiscono sopra: portarlo a termine, o dire per tempo di non poterlo fare, è la forma più concreta di rispetto per il loro lavoro. È dalla continuità che nascono fiducia, competenze condivise e progetti che arrivano a compimento.
 
-Quando le visioni divergono, ognuno è libero di seguire la propria (fork). Riteniamo che questo possa comunque arricchire il makerspace quando dà a ciascun progetto un carattere e uno scopo propri. La divergenza separa i progetti ma non divide le persone: riconoscere l’origine comune e continuare a scambiarsi soluzioni e aiuto fa crescere entrambe le strade.
+Quando le visioni divergono, ognuno è libero di seguire la propria (fork). Riteniamo che questo possa comunque arricchire il makerspace quando dà a ciascun progetto un carattere e uno scopo propri, non quando è un modo per evitare il confronto o sottrarsi a un impegno preso. La divergenza separa i progetti ma non divide le persone: riconoscere l’origine comune e continuare a scambiarsi soluzioni e aiuto fa crescere entrambe le strade.
 
 > “Maintainer/Contributor Model” ([Git Workflow](https://git-scm.com/about/distributed))
 >
