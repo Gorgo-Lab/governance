@@ -53,11 +53,12 @@ Il nostro valore sta nel fare e nel confrontarsi con la realtà, non nel prolung
 
 ## V. Proporre, non imporre
 
-Collaborare è una scelta libera, e per questo richiede chiarezza. Chi apre la propria iniziativa ad altri ne condivide fin dall’inizio finalità, tempi e metodo. Chi si unisce li fa propri e mette il suo aiuto al servizio di quella visione. Le idee di tutti sono benvenute come proposte, mai come pretese, e meritano riconoscimento anche quando non vengono accolte.
+Collaborare è una scelta libera, e per questo richiede chiarezza. Chi apre la propria iniziativa ad altri ne condivide fin dall’inizio finalità, tempi e metodo. Chi si unisce li recepisce e mette il suo aiuto al servizio di quella visione. Le idee di tutti sono benvenute come proposte, mai come pretese, e meritano riconoscimento anche quando non vengono accolte.
 
-Un impegno preso liberamente resta un impegno, per chi guida come per chi si unisce. Gli altri ci fanno affidamento e ci costruiscono sopra: portarlo a termine, o dire per tempo di non poterlo fare, è la forma più concreta di rispetto per il loro lavoro. È dalla continuità che nascono fiducia, competenze condivise e progetti che arrivano a compimento.
+Un impegno preso liberamente resta un impegno , per chi guida come per chi si unisce. Gli altri ci fanno affidamento e ci costruiscono sopra: portarlo a termine, o dire per tempo di non poterlo fare, è la forma più concreta di rispetto per il loro lavoro. È dalla continuità che nascono fiducia, competenze condivise e progetti che arrivano a compimento.
 
-Quando le visioni divergono, ognuno è libero di seguire la propria (fork). Riteniamo che questo possa comunque arricchire il makerspace quando dà a ciascun progetto un carattere e uno scopo propri, non quando è un modo per evitare il confronto o sottrarsi a un impegno preso. La divergenza separa i progetti ma non divide le persone: riconoscere l’origine comune e continuare a scambiarsi soluzioni e aiuto fa crescere entrambe le strade.
+Da un progetto può nascerne una scissione (fork) se le visioni divergono, se non rischia di compromettere la buona riuscita del progetto attivo originale, se non rischia di dividere le persone o di consumare inutilmente risorse.
+Riteniamo che questo possa comunque arricchire il makerspace quando dà a ciascun progetto un carattere e uno scopo propri, non quando è un modo per evitare il confronto o sottrarsi a un impegno preso. Riconoscere il valore dell’origine comune e continuare a scambiarsi soluzioni e aiuto fa crescere entrambe le strade.
 
 > “Maintainer/Contributor Model” ([Git Workflow](https://git-scm.com/about/distributed))
 >
